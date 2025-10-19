@@ -1,0 +1,32 @@
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.code-workspace
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Arduino / PlatformIO
+.build/
+.pio/
+.pioenvs/
+.ccls-cache/
+*.elf
+*.map
+
+# Data
+data/raw/*
+data/processed/*
+
+# Reports
+reports/*.pdf
+
+# Node/JS (si Streamlit/Flask + front)
+node_modules/
+dist/
